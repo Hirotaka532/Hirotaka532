@@ -2,7 +2,7 @@
   <img src="https://giffiles.alphacoders.com/222/222665.gif" width="100%" alt="header gif" />
 </p>
 
-# Hola, soy Hirotaka 👋
+# Hola, soy Hirotaka <img src="https://api.iconify.design/mdi/hand-wave.svg?color=%23008784" width="28" height="28" alt="Hola" />
 
 Este es mi perfil como dev. Sigo buscando en qué quedarme mientras voy haciendo diferentes proyectos; todos los días se puede aprender algo nuevo, ¿por qué no aprovecharlo entonces?
 
